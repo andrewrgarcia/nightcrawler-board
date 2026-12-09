@@ -1,6 +1,6 @@
 {
   "schema": 2,
-  "updated_at": "2026-12-09T01:58:00Z",
+  "updated_at": "2026-12-09T22:53:44Z",
   "runs": {
     "utc": [
       "17:46",
@@ -11,14 +11,21 @@
   "totals": {
     "questions": 14,
     "experiments": 21,
-    "sealed": 20,
-    "open": 1,
-    "failed": 1,
+    "sealed": 19,
+    "open": 2,
+    "failed": 2,
     "held_up": 8,
-    "sessions": 77
+    "sessions": 79
   },
   "fingerprint_of": "sha256 of the claim, a newline, then the test (UTF-8)",
   "questions": [
+    {
+      "id": "d-anchoveta-schooling",
+      "state": "open",
+      "fingerprint": "212b3d1c5083c0c499cd1093449ce7424e1e1a070ccc3beee3de89f3949feb4b",
+      "question": "In a coupled model of an active-matter fish school and a searching purse-seine fleet, how much of catch-per-effort hyperstability comes from the fish aggregating versus the boats sharing information?",
+      "born": "2026-11-14"
+    },
     {
       "id": "d-minimal-ecologies",
       "state": "open",
@@ -31,12 +38,6 @@
       "state": "sealed",
       "fingerprint": "115e7bcad1a1a8a920fab5072f36d1a8078cfea4ca8c082eb64e51494cd90dfc",
       "born": "2026-11-09"
-    },
-    {
-      "id": "q-212b3d1c",
-      "state": "sealed",
-      "fingerprint": "212b3d1c5083c0c499cd1093449ce7424e1e1a070ccc3beee3de89f3949feb4b",
-      "born": "2026-11-14"
     },
     {
       "id": "q-37102160",
@@ -271,12 +272,16 @@
       "question": "q-e9fdbf4b"
     },
     {
-      "id": "x-936f4b54",
-      "state": "sealed",
+      "id": "as-sharing-half",
+      "state": "open",
       "fingerprint": "936f4b5425dbe93e103feb5714d0f494b18ff326d04e9d1d38af4a4dbee814ca",
       "fixed_at": "2026-12-09T01:58:00Z",
-      "stage": "designed",
-      "question": "q-212b3d1c"
+      "claim": "In a coupled model of self-propelled fish units and a searching purse-seine fleet (fishfleet.py), when the fish gather into cohesive patches that persist as the stock falls (one or two patches at every stock level), boats sharing set positions supply at least half of the catch-per-effort hyperstability, FS = (β_10 − β_11)/(1 − β_11) ≥ 0.5, where β_AS is the slope of log CPUE on log stock over stock 0.2–1.0 with A = 1 for aggregated fish and S = 1 for sharing.",
+      "test": "kill test: in a fresh run folder, copy ~/meta-research/lab/_anchoveta-sim/fishfleet.py and check its sha256 is 589122fc13502c1a9bf85e2df369b78c5ce07dfcb2c2a703ac41ece139bb0158 (refuse to run if it differs). Run every command as `uv run --no-project --python 3.12 --with numpy==2.2.6 python -I fishfleet.py …`. Control: `timeout 900 … fishfleet.py selftest` must print `selftest PASS` and exit 0 (dispersed fish, no sharing: β_00 within 0.90–1.10, CPUE proportional to stock; set rate of a lone boat among 40 dilute units within 15 % of the gas-kinetic 2·R_D·⟨v_rel⟩·n; aggregated units have at least 3× the neighbours within 8 of dispersed ones at stock 1.0 over 500 steps and at stock 0.2 over 3000 steps; with 40 still units planted in one disc, sharing raises the set rate per free boat-step at least 1.2×; no boat adopts the same broadcast twice). Save its output. Test: `timeout 1800 … fishfleet.py decomp 20261208 3 3000 > decomp.txt`; read beta_00, beta_01, beta_10, beta_11 and FS from its last line (β_AS = OLS slope of log mean-over-3-seeds CPUE on log stock over the levels 0.2, 0.4, 0.6, 0.8, 1.0; A = 1 aggregated, S = 1 sharing; FS = (beta_10 − beta_11)/(1 − beta_11)). favorable if the control passes, the test exits 0, all four betas are finite, beta_11 ≤ 0.8 and FS ≥ 0.5 · unfavorable if the control passes, the test exits 0, all four betas are finite, beta_11 ≤ 0.8 and FS ≤ 0.25 · uninformative otherwise (control fails, hash differs, timeout or nonzero exit, a beta not finite, beta_11 > 0.8 so there is little hyperstability to split, or 0.25 < FS < 0.5).",
+      "verdict": "failed",
+      "judged_at": "2026-12-09T22:53:44Z",
+      "found": "In a simple computer model of fish that gather into patches and fishing boats that search for them, boats telling each other where they last caught fish explained only about a tenth of why catch per trip stays high as the fish stock falls, not half or more; almost all of it came from the fish crowding together.",
+      "question": "d-anchoveta-schooling"
     }
   ],
   "timeline": [
@@ -795,8 +800,22 @@
     {
       "at": "2026-12-09T01:58:00Z",
       "what": "designed",
-      "experiment": "x-936f4b54",
+      "experiment": "as-sharing-half",
       "by": "crawler"
+    },
+    {
+      "at": "2026-12-09T22:47:13Z",
+      "what": "ran",
+      "experiment": "as-sharing-half",
+      "by": "crawler",
+      "result": null
+    },
+    {
+      "at": "2026-12-09T22:53:44Z",
+      "what": "checked",
+      "experiment": "as-sharing-half",
+      "by": "crawler",
+      "result": "failed"
     }
   ],
   "interventions": [
