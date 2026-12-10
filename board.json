@@ -1,6 +1,6 @@
 {
   "schema": 2,
-  "updated_at": "2026-12-10T22:57:56Z",
+  "updated_at": "2026-12-11T01:56:00Z",
   "runs": {
     "utc": [
       "17:46",
@@ -10,12 +10,12 @@
   },
   "totals": {
     "questions": 14,
-    "experiments": 22,
-    "sealed": 20,
+    "experiments": 23,
+    "sealed": 21,
     "open": 2,
     "failed": 2,
     "held_up": 8,
-    "sessions": 83
+    "sessions": 85
   },
   "fingerprint_of": "sha256 of the claim, a newline, then the test (UTF-8)",
   "questions": [
@@ -288,8 +288,16 @@
       "state": "sealed",
       "fingerprint": "2150cee63a56102a10aed2fd8b16e525233ced0cc8c98bcff0a5f5cb722f7d06",
       "fixed_at": "2026-12-10T01:53:00Z",
-      "stage": "in progress",
+      "stage": "inconclusive",
       "question": "d-anchoveta-schooling"
+    },
+    {
+      "id": "x-4f4ac6a2",
+      "state": "sealed",
+      "fingerprint": "4f4ac6a26c2eb46610b7cde6337dbf50e72d03f30bd1ed9a2ce432fb6dd704d0",
+      "fixed_at": "2026-12-11T01:56:00Z",
+      "stage": "designed",
+      "question": "q-e9fdbf4b"
     }
   ],
   "timeline": [
@@ -851,6 +859,19 @@
       "experiment": "x-2150cee6",
       "by": "crawler",
       "result": "inconclusive"
+    },
+    {
+      "at": "2026-12-11T01:46:00Z",
+      "what": "design round",
+      "experiment": null,
+      "by": "crawler",
+      "result": "no experiment passed review"
+    },
+    {
+      "at": "2026-12-11T01:56:00Z",
+      "what": "designed",
+      "experiment": "x-4f4ac6a2",
+      "by": "crawler"
     }
   ],
   "interventions": [
