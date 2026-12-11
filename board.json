@@ -1,6 +1,6 @@
 {
   "schema": 2,
-  "updated_at": "2026-12-11T23:36:57Z",
+  "updated_at": "2026-12-12T01:46:00Z",
   "runs": {
     "utc": [
       "17:46",
@@ -10,12 +10,12 @@
   },
   "totals": {
     "questions": 14,
-    "experiments": 23,
-    "sealed": 21,
+    "experiments": 24,
+    "sealed": 22,
     "open": 2,
     "failed": 2,
     "held_up": 8,
-    "sessions": 87
+    "sessions": 88
   },
   "fingerprint_of": "sha256 of the claim, a newline, then the test (UTF-8)",
   "questions": [
@@ -31,13 +31,13 @@
       "state": "open",
       "fingerprint": "abbe6d9d51df76c6e75cb35cdc087677dd6f3713941ab66336751d6dd1d03c68",
       "question": "What are the smallest rule sets for agents on a grid that produce populations which persist and cycle instead of dying out or exploding?",
-      "born": "2026-11-10"
+      "born": "2026-11-11"
     },
     {
       "id": "q-115e7bca",
       "state": "sealed",
       "fingerprint": "115e7bcad1a1a8a920fab5072f36d1a8078cfea4ca8c082eb64e51494cd90dfc",
-      "born": "2026-11-10"
+      "born": "2026-11-11"
     },
     {
       "id": "q-37102160",
@@ -55,7 +55,7 @@
       "id": "q-8e3fec74",
       "state": "sealed",
       "fingerprint": "8e3fec742504f0b5281034fa3342a049ed93385b6b84ba8454a853db84a2b798",
-      "born": "2026-11-10"
+      "born": "2026-11-11"
     },
     {
       "id": "q-b9b298cb",
@@ -103,7 +103,7 @@
       "id": "q-fedfa746",
       "state": "sealed",
       "fingerprint": "fedfa746c9ec6a958a2deb42d0a7d16cf1ee3953eecaa9f9e4c1751c9aac5bf0",
-      "born": "2026-11-10"
+      "born": "2026-11-11"
     }
   ],
   "experiments": [
@@ -296,8 +296,16 @@
       "state": "sealed",
       "fingerprint": "4f4ac6a26c2eb46610b7cde6337dbf50e72d03f30bd1ed9a2ce432fb6dd704d0",
       "fixed_at": "2026-12-11T01:56:00Z",
-      "stage": "in progress",
+      "stage": "inconclusive",
       "question": "q-e9fdbf4b"
+    },
+    {
+      "id": "x-34ff33f5",
+      "state": "sealed",
+      "fingerprint": "34ff33f5365d9be5058bafebb245a7c9ed023116d66416dfda881b3e3e5a5a13",
+      "fixed_at": "2026-12-12T01:46:00Z",
+      "stage": "designed",
+      "question": "q-80d7f053"
     }
   ],
   "timeline": [
@@ -886,11 +894,17 @@
       "experiment": "x-4f4ac6a2",
       "by": "crawler",
       "result": "inconclusive"
+    },
+    {
+      "at": "2026-12-12T01:46:00Z",
+      "what": "designed",
+      "experiment": "x-34ff33f5",
+      "by": "crawler"
     }
   ],
   "interventions": [
     "2026-11-09",
-    "2026-11-10",
+    "2026-11-11",
     "2026-11-14",
     "2026-12-05"
   ]
