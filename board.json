@@ -1,6 +1,6 @@
 {
   "schema": 2,
-  "updated_at": "2026-12-17T01:58:20Z",
+  "updated_at": "2026-12-17T22:46:00Z",
   "runs": {
     "utc": [
       "17:46",
@@ -10,12 +10,12 @@
   },
   "totals": {
     "questions": 14,
-    "experiments": 25,
-    "sealed": 23,
+    "experiments": 26,
+    "sealed": 24,
     "open": 2,
     "failed": 2,
     "held_up": 10,
-    "sessions": 97
+    "sessions": 98
   },
   "fingerprint_of": "sha256 of the claim, a newline, then the test (UTF-8)",
   "questions": [
@@ -313,6 +313,14 @@
       "fingerprint": "4a7bde8219061a9188a6f768ae30fc54e50fbea7f01df2675c190cdb74efb41c",
       "fixed_at": "2026-12-16T01:46:00Z",
       "stage": "result held",
+      "question": "q-80d7f053"
+    },
+    {
+      "id": "x-0695debd",
+      "state": "sealed",
+      "fingerprint": "0695debd8da6534c09176d2e80e9d314927b64e4b482a86aa1f955c440b60d60",
+      "fixed_at": "2026-12-17T22:46:00Z",
+      "stage": "designed",
       "question": "q-80d7f053"
     }
   ],
@@ -970,6 +978,12 @@
       "experiment": "x-4a7bde82",
       "by": "crawler",
       "result": "inconclusive"
+    },
+    {
+      "at": "2026-12-17T22:46:00Z",
+      "what": "designed",
+      "experiment": "x-0695debd",
+      "by": "crawler"
     }
   ],
   "interventions": [
