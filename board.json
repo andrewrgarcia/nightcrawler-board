@@ -1,6 +1,6 @@
 {
   "schema": 2,
-  "updated_at": "2026-12-18T22:46:00Z",
+  "updated_at": "2026-12-19T01:46:00Z",
   "runs": {
     "utc": [
       "17:46",
@@ -15,7 +15,7 @@
     "open": 2,
     "failed": 2,
     "held_up": 10,
-    "sessions": 101
+    "sessions": 102
   },
   "fingerprint_of": "sha256 of the claim, a newline, then the test (UTF-8)",
   "questions": [
@@ -24,86 +24,86 @@
       "state": "open",
       "fingerprint": "212b3d1c5083c0c499cd1093449ce7424e1e1a070ccc3beee3de89f3949feb4b",
       "question": "In a coupled model of an active-matter fish school and a searching purse-seine fleet, how much of catch-per-effort hyperstability comes from the fish aggregating versus the boats sharing information?",
-      "born": "2026-11-14"
+      "born": "2026-11-16"
     },
     {
       "id": "d-minimal-ecologies",
       "state": "open",
       "fingerprint": "abbe6d9d51df76c6e75cb35cdc087677dd6f3713941ab66336751d6dd1d03c68",
       "question": "What are the smallest rule sets for agents on a grid that produce populations which persist and cycle instead of dying out or exploding?",
-      "born": "2026-11-14"
+      "born": "2026-11-16"
     },
     {
       "id": "q-115e7bca",
       "state": "sealed",
       "fingerprint": "115e7bcad1a1a8a920fab5072f36d1a8078cfea4ca8c082eb64e51494cd90dfc",
-      "born": "2026-11-14"
+      "born": "2026-11-16"
     },
     {
       "id": "q-37102160",
       "state": "sealed",
       "fingerprint": "37102160b71b10b41bcde177dc1e6e7fb8b4dbe524493e0527eaa62dcba1c351",
-      "born": "2026-11-14"
+      "born": "2026-11-16"
     },
     {
       "id": "q-80d7f053",
       "state": "sealed",
       "fingerprint": "80d7f05327bc1e21459772e2680e8bc2ddfac2e0a1bebb3d415a2490e9b10aa9",
-      "born": "2026-11-14"
+      "born": "2026-11-16"
     },
     {
       "id": "q-8e3fec74",
       "state": "sealed",
       "fingerprint": "8e3fec742504f0b5281034fa3342a049ed93385b6b84ba8454a853db84a2b798",
-      "born": "2026-11-14"
+      "born": "2026-11-16"
     },
     {
       "id": "q-b9b298cb",
       "state": "sealed",
       "fingerprint": "b9b298cb60ab83e279b06a991d2c0727c489599f0b031097fd28cb5569aec6ec",
-      "born": "2026-11-14"
+      "born": "2026-11-16"
     },
     {
       "id": "q-d26a83d3",
       "state": "sealed",
       "fingerprint": "d26a83d335ff33de3cc9d2e11016b19059131ad8746847f75826e40826debabf",
-      "born": "2026-11-14"
+      "born": "2026-11-16"
     },
     {
       "id": "q-d6b1f9b8",
       "state": "sealed",
       "fingerprint": "d6b1f9b8f38323f3503c3f82637a01c46c179ef953e61d5889d4eddb03e41843",
-      "born": "2026-11-14"
+      "born": "2026-11-16"
     },
     {
       "id": "q-d7177f8c",
       "state": "sealed",
       "fingerprint": "d7177f8cbb5ebee071903bb32eb612ac36153a4de12f8bd5f1cc1e4be5bf7cd1",
-      "born": "2026-11-14"
+      "born": "2026-11-16"
     },
     {
       "id": "q-e9fdbf4b",
       "state": "sealed",
       "fingerprint": "e9fdbf4bbd02c8ff7756f0ad4159e5505c8291f90e59c4361cac1173af3f05b9",
-      "born": "2026-11-14"
+      "born": "2026-11-16"
     },
     {
       "id": "q-f8a441fa",
       "state": "sealed",
       "fingerprint": "f8a441fa70ec718ccf9d00c43a4e56b3460f83635f58ba9df109c4dfc6792af8",
-      "born": "2026-11-14"
+      "born": "2026-11-16"
     },
     {
       "id": "q-fecdbf71",
       "state": "sealed",
       "fingerprint": "fecdbf713e78d22a51c147fd85983df8c16edcc93ffb575c0b4d156b8590f601",
-      "born": "2026-11-14"
+      "born": "2026-11-16"
     },
     {
       "id": "q-fedfa746",
       "state": "sealed",
       "fingerprint": "fedfa746c9ec6a958a2deb42d0a7d16cf1ee3953eecaa9f9e4c1751c9aac5bf0",
-      "born": "2026-11-14"
+      "born": "2026-11-16"
     }
   ],
   "experiments": [
@@ -1012,11 +1012,19 @@
       "what": "designed",
       "experiment": "x-b1d31d00",
       "by": "crawler"
+    },
+    {
+      "at": "2026-12-19T01:46:00Z",
+      "what": "design round",
+      "experiment": null,
+      "by": "crawler",
+      "result": "no experiment passed review"
     }
   ],
   "interventions": [
     "2026-11-09",
     "2026-11-14",
+    "2026-11-16",
     "2026-12-05"
   ]
 }
