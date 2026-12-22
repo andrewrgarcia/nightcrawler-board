@@ -9,7 +9,7 @@
     "days": "mon-fri"
   },
   "totals": {
-    "questions": 14,
+    "questions": 18,
     "experiments": 27,
     "sealed": 25,
     "open": 2,
@@ -34,10 +34,22 @@
       "born": "2026-11-09"
     },
     {
+      "id": "q-043e8624",
+      "state": "sealed",
+      "fingerprint": "043e862479a2b44dabeba6cdd43a09c99b5fe2b26f13659eb4810b17c033b524",
+      "born": "2026-12-22"
+    },
+    {
       "id": "q-115e7bca",
       "state": "sealed",
       "fingerprint": "115e7bcad1a1a8a920fab5072f36d1a8078cfea4ca8c082eb64e51494cd90dfc",
       "born": "2026-11-09"
+    },
+    {
+      "id": "q-2e9ce749",
+      "state": "sealed",
+      "fingerprint": "2e9ce749ccda2e5bf37050cb175d75f9731141ac879ea546ae4f9119f6840665",
+      "born": null
     },
     {
       "id": "q-37102160",
@@ -58,6 +70,12 @@
       "born": "2026-11-09"
     },
     {
+      "id": "q-9e9d3e07",
+      "state": "sealed",
+      "fingerprint": "9e9d3e0705dc8d7c1b6af0d1f3304dcda7ed7d464aae558e86effc1a2394a1f0",
+      "born": null
+    },
+    {
       "id": "q-b9b298cb",
       "state": "sealed",
       "fingerprint": "b9b298cb60ab83e279b06a991d2c0727c489599f0b031097fd28cb5569aec6ec",
@@ -68,6 +86,12 @@
       "state": "sealed",
       "fingerprint": "d26a83d335ff33de3cc9d2e11016b19059131ad8746847f75826e40826debabf",
       "born": "2026-11-14"
+    },
+    {
+      "id": "q-d5db6f8c",
+      "state": "sealed",
+      "fingerprint": "d5db6f8c1d235dc55b7ba328edbab3260817d9f456964cfb813e850491ba6414",
+      "born": "2026-12-22"
     },
     {
       "id": "q-d6b1f9b8",
