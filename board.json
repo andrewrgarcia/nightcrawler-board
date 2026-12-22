@@ -24,14 +24,16 @@
       "state": "open",
       "fingerprint": "212b3d1c5083c0c499cd1093449ce7424e1e1a070ccc3beee3de89f3949feb4b",
       "question": "In a coupled model of an active-matter fish school and a searching purse-seine fleet, how much of catch-per-effort hyperstability comes from the fish aggregating versus the boats sharing information?",
-      "born": "2026-11-14"
+      "born": "2026-11-14",
+      "set_aside": true
     },
     {
       "id": "d-minimal-ecologies",
       "state": "open",
       "fingerprint": "abbe6d9d51df76c6e75cb35cdc087677dd6f3713941ab66336751d6dd1d03c68",
       "question": "What are the smallest rule sets for agents on a grid that produce populations which persist and cycle instead of dying out or exploding?",
-      "born": "2026-11-09"
+      "born": "2026-11-09",
+      "set_aside": true
     },
     {
       "id": "q-043e8624",
@@ -43,49 +45,55 @@
       "id": "q-115e7bca",
       "state": "sealed",
       "fingerprint": "115e7bcad1a1a8a920fab5072f36d1a8078cfea4ca8c082eb64e51494cd90dfc",
-      "born": "2026-11-09"
+      "born": "2026-11-09",
+      "set_aside": true
     },
     {
       "id": "q-2e9ce749",
       "state": "sealed",
       "fingerprint": "2e9ce749ccda2e5bf37050cb175d75f9731141ac879ea546ae4f9119f6840665",
-      "born": null
+      "born": "2026-12-22"
     },
     {
       "id": "q-37102160",
       "state": "sealed",
       "fingerprint": "37102160b71b10b41bcde177dc1e6e7fb8b4dbe524493e0527eaa62dcba1c351",
-      "born": "2026-11-14"
+      "born": "2026-11-14",
+      "set_aside": true
     },
     {
       "id": "q-80d7f053",
       "state": "sealed",
       "fingerprint": "80d7f05327bc1e21459772e2680e8bc2ddfac2e0a1bebb3d415a2490e9b10aa9",
-      "born": "2026-11-14"
+      "born": "2026-11-14",
+      "set_aside": true
     },
     {
       "id": "q-8e3fec74",
       "state": "sealed",
       "fingerprint": "8e3fec742504f0b5281034fa3342a049ed93385b6b84ba8454a853db84a2b798",
-      "born": "2026-11-09"
+      "born": "2026-11-09",
+      "set_aside": true
     },
     {
       "id": "q-9e9d3e07",
       "state": "sealed",
       "fingerprint": "9e9d3e0705dc8d7c1b6af0d1f3304dcda7ed7d464aae558e86effc1a2394a1f0",
-      "born": null
+      "born": "2026-12-22"
     },
     {
       "id": "q-b9b298cb",
       "state": "sealed",
       "fingerprint": "b9b298cb60ab83e279b06a991d2c0727c489599f0b031097fd28cb5569aec6ec",
-      "born": "2026-11-14"
+      "born": "2026-11-14",
+      "set_aside": true
     },
     {
       "id": "q-d26a83d3",
       "state": "sealed",
       "fingerprint": "d26a83d335ff33de3cc9d2e11016b19059131ad8746847f75826e40826debabf",
-      "born": "2026-11-14"
+      "born": "2026-11-14",
+      "set_aside": true
     },
     {
       "id": "q-d5db6f8c",
@@ -97,37 +105,43 @@
       "id": "q-d6b1f9b8",
       "state": "sealed",
       "fingerprint": "d6b1f9b8f38323f3503c3f82637a01c46c179ef953e61d5889d4eddb03e41843",
-      "born": "2026-11-14"
+      "born": "2026-11-14",
+      "set_aside": true
     },
     {
       "id": "q-d7177f8c",
       "state": "sealed",
       "fingerprint": "d7177f8cbb5ebee071903bb32eb612ac36153a4de12f8bd5f1cc1e4be5bf7cd1",
-      "born": "2026-11-14"
+      "born": "2026-11-14",
+      "set_aside": true
     },
     {
       "id": "q-e9fdbf4b",
       "state": "sealed",
       "fingerprint": "e9fdbf4bbd02c8ff7756f0ad4159e5505c8291f90e59c4361cac1173af3f05b9",
-      "born": "2026-11-14"
+      "born": "2026-11-14",
+      "set_aside": true
     },
     {
       "id": "q-f8a441fa",
       "state": "sealed",
       "fingerprint": "f8a441fa70ec718ccf9d00c43a4e56b3460f83635f58ba9df109c4dfc6792af8",
-      "born": "2026-11-14"
+      "born": "2026-11-14",
+      "set_aside": true
     },
     {
       "id": "q-fecdbf71",
       "state": "sealed",
       "fingerprint": "fecdbf713e78d22a51c147fd85983df8c16edcc93ffb575c0b4d156b8590f601",
-      "born": "2026-11-14"
+      "born": "2026-11-14",
+      "set_aside": true
     },
     {
       "id": "q-fedfa746",
       "state": "sealed",
       "fingerprint": "fedfa746c9ec6a958a2deb42d0a7d16cf1ee3953eecaa9f9e4c1751c9aac5bf0",
-      "born": "2026-11-09"
+      "born": "2026-11-09",
+      "set_aside": true
     }
   ],
   "experiments": [
@@ -137,6 +151,7 @@
       "fingerprint": "522f772555ba3c01a38f950a553a89dc5bd74a7349fbd4d12b90946a5b7cbbec",
       "fixed_at": "2026-11-09T16:05:12Z",
       "stage": "designed",
+      "set_aside": true,
       "question": "q-8e3fec74"
     },
     {
@@ -145,6 +160,7 @@
       "fingerprint": "52b33a36ef0452838aa4404a5684fa59226aa5eb9e14774b21e89d7951b2bdd6",
       "fixed_at": "2026-11-09T16:05:12Z",
       "stage": "designed",
+      "set_aside": true,
       "question": "q-8e3fec74"
     },
     {
@@ -153,6 +169,7 @@
       "fingerprint": "9fa444c8db3770eb5f597ea7fe65224cf404f10ca3af536712d1f04686c847ad",
       "fixed_at": "2026-11-09T16:05:12Z",
       "stage": "designed",
+      "set_aside": true,
       "question": "q-8e3fec74"
     },
     {
@@ -189,6 +206,7 @@
       "fingerprint": "c4fc72805b5e85fd3292d8645cc67aa81f33ae4ec8f322b9df879db34f252a12",
       "fixed_at": "2026-11-16T17:55:00Z",
       "stage": "designed",
+      "set_aside": true,
       "question": "d-minimal-ecologies"
     },
     {
@@ -197,6 +215,7 @@
       "fingerprint": "d57cce3e7ee89fa0e9ac74e8c0108f62f2fd115b0c2b52e5d0647735faa835e9",
       "fixed_at": "2026-11-16T17:55:00Z",
       "stage": "designed",
+      "set_aside": true,
       "question": "d-minimal-ecologies"
     },
     {
@@ -205,6 +224,7 @@
       "fingerprint": "f17603fb9a773061d25082f98f29b9060fa97daf40dbd2e1401a34d7f0544008",
       "fixed_at": "2026-11-16T17:55:00Z",
       "stage": "designed",
+      "set_aside": true,
       "question": "d-minimal-ecologies"
     },
     {
@@ -277,6 +297,7 @@
       "fingerprint": "686973e17fba9e2b2d2c5903c74ea81c28d1876c8e724e8d0ef8973d3ec18125",
       "fixed_at": "2026-12-01T01:47:00Z",
       "stage": "designed",
+      "set_aside": true,
       "question": "q-8e3fec74"
     },
     {
@@ -285,6 +306,7 @@
       "fingerprint": "8be82485d0fae75b316022fcdf54f07ea347a42398a679c92cd855b7ee8d6ed7",
       "fixed_at": "2026-12-01T01:47:00Z",
       "stage": "designed",
+      "set_aside": true,
       "question": "q-8e3fec74"
     },
     {
@@ -353,6 +375,7 @@
       "fingerprint": "b1d31d00f8b13af4f1eeefce088e6cdde9a4a13d5eb6a11513f0bdc5ba02d3c7",
       "fixed_at": "2026-12-18T22:46:00Z",
       "stage": "designed",
+      "set_aside": true,
       "question": "q-d7177f8c"
     }
   ],
