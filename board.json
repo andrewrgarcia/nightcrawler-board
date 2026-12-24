@@ -1,6 +1,6 @@
 {
   "schema": 2,
-  "updated_at": "2026-12-24T01:51:56Z",
+  "updated_at": "2026-12-24T23:09:01Z",
   "runs": {
     "utc": [
       "17:46",
@@ -15,7 +15,7 @@
     "open": 2,
     "failed": 2,
     "held_up": 11,
-    "sessions": 107
+    "sessions": 109
   },
   "fingerprint_of": "sha256 of the claim, a newline, then the test (UTF-8)",
   "questions": [
@@ -1108,6 +1108,20 @@
       "experiment": "x-89985d2d",
       "by": "crawler",
       "result": "held up"
+    },
+    {
+      "at": "2026-12-24T22:48:31Z",
+      "what": "ran",
+      "experiment": "x-89985d2d",
+      "by": "crawler",
+      "result": null
+    },
+    {
+      "at": "2026-12-24T23:09:01Z",
+      "what": "checked",
+      "experiment": "x-89985d2d",
+      "by": "crawler",
+      "result": "inconclusive"
     }
   ],
   "interventions": [
