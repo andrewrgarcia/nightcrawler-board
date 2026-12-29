@@ -1,6 +1,6 @@
 {
   "schema": 2,
-  "updated_at": "2026-12-29T01:46:00Z",
+  "updated_at": "2026-12-29T22:59:57Z",
   "runs": {
     "utc": [
       "17:46",
@@ -11,11 +11,11 @@
   "totals": {
     "questions": 18,
     "experiments": 29,
-    "sealed": 27,
-    "open": 2,
-    "failed": 2,
+    "sealed": 26,
+    "open": 3,
+    "failed": 3,
     "held_up": 11,
-    "sessions": 110
+    "sessions": 112
   },
   "fingerprint_of": "sha256 of the claim, a newline, then the test (UTF-8)",
   "questions": [
@@ -36,6 +36,13 @@
       "set_aside": true
     },
     {
+      "id": "d-tumor-drug",
+      "state": "open",
+      "fingerprint": "2e9ce749ccda2e5bf37050cb175d75f9731141ac879ea546ae4f9119f6840665",
+      "question": "Taking the established models of how a cancer drug moves through the body and acts on a tumor as given, what can be proved exactly about when a treatment works or fails, where the field now simulates or fits?",
+      "born": "2026-12-22"
+    },
+    {
       "id": "q-043e8624",
       "state": "sealed",
       "fingerprint": "043e862479a2b44dabeba6cdd43a09c99b5fe2b26f13659eb4810b17c033b524",
@@ -47,12 +54,6 @@
       "fingerprint": "115e7bcad1a1a8a920fab5072f36d1a8078cfea4ca8c082eb64e51494cd90dfc",
       "born": "2026-11-26",
       "set_aside": true
-    },
-    {
-      "id": "q-2e9ce749",
-      "state": "sealed",
-      "fingerprint": "2e9ce749ccda2e5bf37050cb175d75f9731141ac879ea546ae4f9119f6840665",
-      "born": "2026-12-22"
     },
     {
       "id": "q-37102160",
@@ -384,15 +385,19 @@
       "fingerprint": "89985d2dab599c9ac3d02e7b04d3841c2e3191a70ed066f332619d4cfdb95e96",
       "fixed_at": "2026-12-23T22:46:00Z",
       "stage": "result held",
-      "question": "q-2e9ce749"
+      "question": "d-tumor-drug"
     },
     {
-      "id": "x-1d890b89",
-      "state": "sealed",
+      "id": "td-mixed-start-two-orders",
+      "state": "open",
       "fingerprint": "1d890b89ccfc2f5df039299796a670197cf4bf6e7cf00aa0985290999f0480f0",
       "fixed_at": "2026-12-29T01:46:00Z",
-      "stage": "designed",
-      "question": "q-2e9ce749"
+      "claim": "For a cell line whose resistance can switch back (sensitive cells' daughters turn resistant with chance u, resistant cells' daughters turn sensitive again with chance v), on every case of the fixed grid (12 growth settings × u in {1/8, 1/2} × resistant kill factor rho in {0, 1/2} × v in {1/4, 1/2} × every multiset of 3 daily kills from {0, 1/4, 1/2, 3/4} with two or more distinct values: 1536 cases), the order of the same kills that gives the largest exact chance of clearing a mixed start of n_S sensitive and n_R resistant cells (n_S, n_R ≥ 1, n_S + n_R ≤ 4) is always a best order for one sensitive cell or for one resistant cell (no compromise order), and for at least one case and start it is not the heaviest-first order.",
+      "test": "kill test: in a fresh run folder, copy ~/meta-research/lab/_tumor-drug-sim/mix_order.py (sha256 c7e9a2f06945e7c6d760cb2148e302fa5a5dda920dae564b131496a7ce2b80bc), ~/meta-research/lab/_tumor-drug-sim/order_ext.py (sha256 ea31d4d12daaea99f44f022b7ad35e8e9dfe7c1b2aa1ce662f50617e2477857b) and ~/meta-research/lab/_scout/_check.py (sha256 bc17bdb150cab48b8a6f6073a01602081a55bcf11ec9b4987f1148de28d9e9ea); refuse to run if any differs. Python 3 standard library only. Control: `python3 mix_order.py selftest` prints `selftest PASS` and exits 0 (hand cases 3/4 and 23/32 with u = 0; u = 0 equals order_ext.py's one-type model; no drug gives q^(n_S + n_R); rho = 1 gives the one-type value squared; a day with kill 1 for both types gives 1; an untouched resistant cell gives q; the two routes agree on kills in thirds, outside the census). Check program `check.py`, written and run in the run folder before the census is run: with `_check`, tests(E) for an extinction function E(d, b, u, rho, v, ps, n_S, n_R) are (i) E(1/4, 1/2, 0, 0, 0, (1/2, 0), 1, 0) = 3/4 and E(1/4, 1/2, 0, 0, 0, (0, 1/2), 1, 0) = 23/32; (ii) E(d, b, 1/8, 1/2, 1/4, (0, 0, 0), n_S, n_R) = (d/b)^(n_S + n_R) at each of the 12 grid pairs for (n_S, n_R) = (2, 1) and (1, 2); (iii) E(d, b, 1/8, 1, 1/4, (3/4, 1/4, 0), 1, 1) = order_ext.ext_comp(d, b, (3/4, 1/4, 0))² at each grid pair; (iv) E(d, b, 1/3, 1/3, 1/3, ps, n_S, n_R) = mix_order.ext_fwd(d, b, 1/3, 1/3, 1/3, ps, n_S, n_R) for every order ps of (3/4, 1/4, 0) (u, rho, v outside the census, so check.py prints no census value), at (d, b) in {(1/8, 5/8), (1/4, 1/2), (3/8, 5/8)} and (n_S, n_R) in {(1, 1), (2, 1), (0, 1)}. Run it on mix_order.ext_comp, then `mutants` on these five planted wrong answers, fixed here: (1) reversed composition (the last day's kill applied to the starting cells first); (2) exponents swapped, f_S^n_R · f_R^n_S (agrees whenever n_S = n_R); (3) reversion on one daughter only, the resistant division term b·(v s + (1 − v) r)·r instead of b·(v s + (1 − v) r)²; (4) q = 1 − d/b instead of d/b (agrees with the truth at d = 1/4, b = 1/2, so it passes test (i)); (5) the resistant kill chance p instead of rho·p. Mutants 3 and 5 are caught by test (iv) alone (check.py lists them as caught by one test only; that is expected). Test: `timeout 1800 python3 mix_order.py census > census.txt`, exit code recorded (exit 2 means the two routes disagreed). Gate G: the control passes, check.py exits 0 and prints `all … checks passed · mutants caught 5/5` with no mutant reported as \"caught: raised\", and the census exits 0 and prints its `cases=1536 …` line. favorable if G holds, census.txt prints `compromise=0` and `switch=` at least 1 · unfavorable if G holds and census.txt prints `compromise=` above 0, or `switch=0` · uninformative otherwise (control fails, timeout, routes disagree, any run exits non-zero, a mutant survives or is caught only by raising).",
+      "verdict": "failed",
+      "judged_at": "2026-12-29T22:59:57Z",
+      "found": "In a simple model of a growing group of cells whose drug resistance can switch on and off, the best order of the same daily doses for a group that starts with both kinds of cell was often neither the best order for a lone sensitive cell nor for a lone resistant cell, in 1305 of 9216 small exact cases, so no simple two-schedule rule holds.",
+      "question": "d-tumor-drug"
     }
   ],
   "timeline": [
@@ -1134,8 +1139,22 @@
     {
       "at": "2026-12-29T01:46:00Z",
       "what": "designed",
-      "experiment": "x-1d890b89",
+      "experiment": "td-mixed-start-two-orders",
       "by": "crawler"
+    },
+    {
+      "at": "2026-12-29T22:47:29Z",
+      "what": "ran",
+      "experiment": "td-mixed-start-two-orders",
+      "by": "crawler",
+      "result": null
+    },
+    {
+      "at": "2026-12-29T22:59:57Z",
+      "what": "checked",
+      "experiment": "td-mixed-start-two-orders",
+      "by": "crawler",
+      "result": "failed"
     }
   ],
   "interventions": [
