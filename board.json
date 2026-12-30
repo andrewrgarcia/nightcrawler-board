@@ -1,6 +1,6 @@
 {
   "schema": 2,
-  "updated_at": "2026-12-30T01:50:58Z",
+  "updated_at": "2026-12-30T22:52:37Z",
   "runs": {
     "utc": [
       "17:46",
@@ -11,11 +11,11 @@
   "totals": {
     "questions": 18,
     "experiments": 30,
-    "sealed": 27,
-    "open": 3,
-    "failed": 3,
+    "sealed": 26,
+    "open": 4,
+    "failed": 4,
     "held_up": 11,
-    "sessions": 113
+    "sessions": 115
   },
   "fingerprint_of": "sha256 of the claim, a newline, then the test (UTF-8)",
   "questions": [
@@ -400,11 +400,15 @@
       "question": "d-tumor-drug"
     },
     {
-      "id": "x-b12a6d55",
-      "state": "sealed",
+      "id": "td-mix-winner-count",
+      "state": "open",
       "fingerprint": "b12a6d55b4127f351b5fcaabdf84d241e1cdf1d6a0ee43e6ac3e0555c71bb49e",
       "fixed_at": "2026-12-30T01:50:58Z",
-      "stage": "designed",
+      "claim": "For a cell line whose resistance can switch back (the two-type model of mix_order.py as it stands), on every case of the fixed grid (96 settings: 12 growth pairs (d, b) × u in {1/8, 1/2} × rho in {0, 1/2} × v in {1/4, 1/2}; × every multiset of T daily kills from {0, 1/4, 1/2, 3/4} with two or more distinct values; T = 3: 1536 cases, T = 4: 2976 cases), the number K of distinct orders that are the unique best order for some mix of sensitive and resistant starting cells is at most T + 1, and K = 5 in at least one T = 4 case.",
+      "test": "kill test: in a fresh run folder, copy ~/meta-research/lab/_tumor-drug-sim/hull_winners.py (sha256 8c89f8851b9c2a2a5de2ea4bc4a202076e4d88edf880021060cc573efdbf243b), ~/meta-research/lab/_tumor-drug-sim/hull_check.py (sha256 c0eb9d8be23ce9f4991bcc0d2225125eca4da43e1707dd18138ba6e1f84d75f5), ~/meta-research/lab/_tumor-drug-sim/mix_order.py (sha256 c7e9a2f06945e7c6d760cb2148e302fa5a5dda920dae564b131496a7ce2b80bc) and ~/meta-research/lab/_scout/_check.py (sha256 bc17bdb150cab48b8a6f6073a01602081a55bcf11ec9b4987f1148de28d9e9ea); refuse to run if any differs. Python 3 standard library only. Control: `python3 hull_winners.py selftest` prints `selftest PASS` and exits 0 (hand point sets with K = 1, 2, 3; a log-collinear middle point stops with the ambiguity path; a middle point (1/5, 1/5) below the log chord gives K = 2; u = rho = v = 0 gives K = 1 with heaviest-first; both routes agree on kills in thirds outside the census). Check program: `python3 hull_check.py`, run before the census: eight fixed tests of the winner count W (one point 1; a dominated point 1; a two-point trade-off 2; middle (3/10, 3/10) between (1/2, 1/8) and (1/8, 1/2) gives 3; middle (1/5, 1/5) gives 2; two orders sharing a point count once, 2; a four-vertex set whose third vertex is best for no start with 4 or fewer cells (first at (5, 6)), 4; the model at d = 1/4, b = 1/2, u = rho = v = 0, kills (3/4, 1/4, 0), 1), then `mutants` on these five planted wrong answers, fixed here: (1) the size of the Pareto front instead of the hull (agrees on the first four tests); (2) the hull taken in linear space (f_S, f_R) instead of log space (agrees on the worked trade-off and on the model test); (3) winners found only from integer starts with n_S + n_R ≤ 4; (4) the turn sign flipped (keeps points under the chord); (5) orders counted instead of point classes. Mutants 1, 3 and 5 are caught by one test each (hull_check.py lists them; that is expected). Test: `timeout 1800 python3 hull_winners.py census > census.txt`, exit code recorded (exit 2: the routes disagree, a hull vertex without an exact witness or an integer start whose unique best order is not a hull vertex; exit 3: a turn sign within 1e-50 or a witness needing more than 10000 cells). Gate G: the control passes, hull_check.py exits 0 and prints `all 8 checks passed · mutants caught 5/5` with no mutant reported as \"caught: raised\", and the census exits 0 and prints the two lines `T=3 cases=1536 …` and `T=4 cases=2976 …`. favorable if G holds, the T=3 line has maxK ≤ 4 and the T=4 line has maxK=5 · unfavorable if G holds and the T=3 line has maxK ≥ 5, or the T=4 line has maxK other than 5 · uninformative otherwise (control fails, timeout, exit 2 or 3, any run exits non-zero, a mutant survives or is caught only by raising).",
+      "verdict": "failed",
+      "judged_at": "2026-12-30T22:52:37Z",
+      "found": "In a simple model of a tumour with cells that can lose and regain drug tolerance, we counted exactly how many different orders of the same daily doses can be the best order for some mix of starting cells, and found up to all six orders for three-day courses and ten of twenty-four for four-day courses, far more than the guessed limit of one more than the number of days.",
       "question": "d-tumor-drug"
     }
   ],
@@ -1167,8 +1171,22 @@
     {
       "at": "2026-12-30T01:50:58Z",
       "what": "designed",
-      "experiment": "x-b12a6d55",
+      "experiment": "td-mix-winner-count",
       "by": "crawler"
+    },
+    {
+      "at": "2026-12-30T22:47:21Z",
+      "what": "ran",
+      "experiment": "td-mix-winner-count",
+      "by": "crawler",
+      "result": null
+    },
+    {
+      "at": "2026-12-30T22:52:37Z",
+      "what": "checked",
+      "experiment": "td-mix-winner-count",
+      "by": "crawler",
+      "result": "failed"
     }
   ],
   "interventions": [
